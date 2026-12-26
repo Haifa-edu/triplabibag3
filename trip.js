@@ -53,7 +53,7 @@ function decor(i){return '<div class="decor" aria-hidden="true">'+motifs[i]+'</d
 function openTrip(i){
  host.className='t'+i;
  if(!i){
- host.innerHTML='<section class="lobby"><div class="by">رياضيات الصف الثالث الابتدائي</div><div class="mascot">🐝</div><h1>رحلات لبيبة</h1><div class="tag">لبيبة لبيبة.. يلّا نجيبها!</div><div class="worlds"></div><div class="tripMetrics" aria-live="polite"></div><div class="by">إعداد وتصميم هيفاء الوذيناني</div></section>';
+ host.innerHTML='<section class="lobby"><div class="by">رياضيات الصف الثالث الابتدائي</div><div class="mascot">🐝</div><h1>رحلات لبيبة</h1><div class="tag">لبيبة لبيبة.. يلّا نجيبها!</div><div class="by" style="margin-top:6px">إعداد وتصميم هيفاء الوذيناني</div><div class="worlds"></div><div class="tripMetrics" aria-live="polite"></div></section>';
  for(let n=1;n<=4;n++){
  let card=document.createElement('button'),count=banks[n].length,finished=states[n].done.size;
  card.className='world t'+n;
